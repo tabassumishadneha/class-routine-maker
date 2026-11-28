@@ -1,0 +1,17 @@
+class_id,section,course,teacher,type,duration_slots
+1,5AF,URED-3503,ADJ.IS/SJ,theory,2
+2,5AF,CSE-3532,AKA_IND,lab,2
+3,5AF,CSE-3532,AKA_IND,lab,2
+4,5AF,CSE-3523,JFR_ADJ,theory,2
+5,5AF,CSE-3521,SAH,theory,2
+6,5AF,CSE-3527,IBH,theory,1
+7,5AF,CSE-3529,AHS,theory,2
+8,5AF,EEE-2422,NT,lab,2
+9,5AF,MDP-3505,MKS_CGED,theory,1
+10,5AF,EEE-2421,NT,theory,2
+11,5AF,CSE-3529,AHS,theory,1
+12,5AF,CSE-3528,IBH,lab,2
+13,5AF,CSE-3521,SAH,theory,1
+14,5AF,CSE-3527,IBH,theory,2
+15,5AF,CSE-3523,JFR_ADJ,theory,1
+16,5AF,CSE-3524,JFR_ADJ,lab,2
